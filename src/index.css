@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Premium Joyful Honey, Sunset, and Cream Color Accents */
+  --color-gold-50: #fffbeb;
+  --color-gold-100: #fef3c7;
+  --color-gold-200: #fde68a;
+  --color-gold-300: #fcd34d;
+  --color-gold-400: #f59e0b; /* Sunny Golden Amber */
+  --color-gold-500: #d97706; /* Sweet Apricot Orange */
+  --color-gold-600: #b45309;
+  --color-gold-700: #92400e;
+  --color-gold-800: #78350f;
+  --color-gold-900: #451a03;
+  --color-gold-950: #291001;
+
+  /* Cozy Light Biscuit & Milk Chocolate Tones (Replaces cold dark Onyx) */
+  --color-onyx-50: #2b1a13; /* Deep roasted cocoa */
+  --color-onyx-100: #3e271e; /* Cozy warm espresso body text */
+  --color-onyx-200: #523a2a; /* Hazelnut */
+  --color-onyx-300: #6b4f3b; /* Warm toast */
+  --color-onyx-400: #846550; /* Taupe cookie */
+  --color-onyx-500: #9e826c;
+  --color-onyx-600: #b29984;
+  --color-onyx-700: #d0beae; /* Warm cappuccino divider */
+  --color-onyx-800: #ebdcd0; /* Creamy waffle outline */
+  --color-onyx-900: #f8f1e7; /* Delicious biscuit-beige card surface */
+  --color-onyx-950: #fefdfb; /* Sun-drenched warm milky cream background */
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-onyx-950);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-onyx-800);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-800);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-onyx-950);
+  color: var(--color-onyx-100);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}

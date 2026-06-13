@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Dog Daddy Texas",
+  "description": "Premium companion and protective dog breed showcase in Texas. Catalog of available puppies, health guarantees, and trust-focused adoption and purchase inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
